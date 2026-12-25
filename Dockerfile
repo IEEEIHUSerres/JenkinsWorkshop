@@ -1,4 +1,4 @@
-FROM jenkins/jenkins:2.595-jdk25
+FROM jenkins/jenkins:2.596-jdk25
 LABEL MAINTAINER="Iordanis Kostelidis <kostelidis@ieee.org>"
 
 USER root
